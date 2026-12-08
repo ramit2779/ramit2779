@@ -1,6 +1,4 @@
-- 👋 Hi, I’m @ramit2779
-- 👀 I’m interested in web developing
-- 🌱 I’m currently learning Java 
+- 👋 Hi, I’m @ramit
   
 
 <!---
